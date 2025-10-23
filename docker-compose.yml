@@ -1,0 +1,16 @@
+services:
+  php_odev:
+    build: .
+    container_name: php_odev
+    ports:
+      - "8080:80"
+    environment:
+      RUNNING_IN_DOCKER: "1"
+      SQLITE_PATH: "/var/lib/appdata/sqlite/my_db.db"   
+    volumes:
+      - ./public:/var/www/html/public:rw
+      - sqlite_data:/var/lib/appdata/sqlite:rw     
+    restart: unless-stopped
+
+volumes:
+  sqlite_data:
