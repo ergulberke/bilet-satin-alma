@@ -7,3 +7,4 @@ PHP (Apache) + SQLite ile bilet satın alma uygulaması. Docker ile paketlenmiş
 ```bash
 docker compose up -d --build
 # Aç: http://localhost:8080
+Bu .db dosyasındaki default admin: berke@gmail.com Şifre: Test123.
